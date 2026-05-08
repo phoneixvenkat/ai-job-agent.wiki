@@ -14,7 +14,7 @@ Welcome to the JobPilot AI documentation. This wiki covers the complete system a
 
 ## About
 
-JobPilot AI is a multi-agent AI system that automates the entire job application process. Built as an MS Data Science capstone project at the University of New Haven under Professor Div Pithadia
+JobPilot AI is a multi-agent AI system that automates the entire job application process. Built as an MS Data Science capstone project at the University of New Haven under Professor Div Pithadia.
 
 **Author:** Venkatasaikumar Erla  
 **GitHub:** [phoneixvenkat](https://github.com/phoneixvenkat)
