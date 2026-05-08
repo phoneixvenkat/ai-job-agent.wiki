@@ -11,7 +11,6 @@ Welcome to the JobPilot AI documentation. This wiki covers the complete system a
 - [[Agent Documentation]]
 - [[API Reference]]
 - [[Database Schema]]
-- [[Demo Guide]]
 
 ## About
 
